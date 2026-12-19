@@ -157,7 +157,7 @@ To show this again, type \`!shiphelp\`.
       model: GPT_MODEL_ID,
       messages: chatHistory,
       temperature: TEMPERATURE,
-      max_tokens: MAX_TOKENS,
+      //max_tokens: MAX_TOKENS,
       max_completion_tokens: MAX_TOKENS
     });
 

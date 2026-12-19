@@ -23,7 +23,7 @@ process.on('uncaughtException', (e) => console.error('UNCAUGHT EXCEPTION:', e));
 const DISCORD_TOKEN = (process.env.DISCORD_TOKEN || '').trim();
 const OPENAI_API_KEY = (process.env.OPENAI_API_KEY || '').trim();
 const CUSTOM_GPT_ID = process.env.CUSTOM_GPT_ID;
-const TEMPERATURE = parseFloat(process.env.TEMPERATURE || 0.7);
+//const TEMPERATURE = parseFloat(process.env.TEMPERATURE || 0.7);
 const MAX_TOKENS = parseInt(process.env.MAX_TOKENS, 10) || 2000;
 const GPT_MODEL_ID = process.env.GPT_MODEL_ID;
 
@@ -156,7 +156,7 @@ To show this again, type \`!shiphelp\`.
       // model: 'gpt-4o',
       model: GPT_MODEL_ID,
       messages: chatHistory,
-      temperature: TEMPERATURE,
+      //temperature: TEMPERATURE,
       //max_tokens: MAX_TOKENS,
       max_completion_tokens: MAX_TOKENS
     });

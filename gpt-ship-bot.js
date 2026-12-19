@@ -158,7 +158,7 @@ To show this again, type \`!shiphelp\`.
       messages: chatHistory,
       temperature: TEMPERATURE,
       max_tokens: MAX_TOKENS,
-      max_completion_tokens: MAX_TOKENS,
+      max_completion_tokens: MAX_TOKENS
     });
 
     const reply = completion.choices[0].message.content.trim();
